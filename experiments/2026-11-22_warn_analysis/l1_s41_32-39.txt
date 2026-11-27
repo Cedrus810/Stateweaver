@@ -1,0 +1,44 @@
+
+=== l1_s41 step 32  status=ALARM  events=[['lost', 9]]
+  ref:   r0 +0.0000 [backward|forward|random|search|vr]  r1 +2.6112 [backward|forward|random|search|vr]
+  *L0    +0.0000 mHa | sigma vs ref: r0 1.0000  r1 0.0692
+
+=== l1_s41 step 33  status=ALARM  events=[]
+  ref:   r0 +0.0000 [backward|forward|random|search|vr]  r1 +2.9118 [backward|forward|random|search|vr]
+  *L0    +0.0000 mHa | sigma vs ref: r0 1.0000  r1 0.0798
+  r0 vs prev ref: r0' 0.9836  r1' 0.0470 | vs prev selected L: 0.9836
+  r1 vs prev ref: r0' 0.1099  r1' 0.9836 | vs prev selected L: 0.1090
+
+=== l1_s41 step 34  status=ALARM  events=[]
+  ref:   r0 +0.0000 [backward|forward|random|search|vr]  r1 +2.6443 [backward|forward|random|search|vr]
+  *L0    +0.0001 mHa | sigma vs ref: r0 1.0000  r1 0.1295
+  r0 vs prev ref: r0' 0.9835  r1' 0.0227 | vs prev selected L: 0.9835
+  r1 vs prev ref: r0' 0.1916  r1' 0.9835 | vs prev selected L: 0.1933
+
+=== l1_s41 step 35  status=ALARM  events=[]
+  ref:   r0 +0.0000 [backward|forward|random|search|vr]  r1 +2.0708 [backward|random|search|vr]
+  *L0    +0.0007 mHa | sigma vs ref: r0 0.9998  r1 0.3759
+  r0 vs prev ref: r0' 0.9857  r1' 0.0580 | vs prev selected L: 0.9857
+  r1 vs prev ref: r0' 0.4616  r1' 0.9395 | vs prev selected L: 0.4582
+
+=== l1_s41 step 36  status=ALARM  events=[]
+  ref:   r0 +0.0000 [backward|random|search|vr]  r1 +1.9062 [backward|forward|random|search|vr]
+  *L0    +0.0368 mHa | sigma vs ref: r0 0.9517  r1 0.3604
+  r0 vs prev ref: r0' 0.9008  r1' 0.0410 | vs prev selected L: 0.9092
+  r1 vs prev ref: r0' 0.4835  r1' 0.9810 | vs prev selected L: 0.4660
+
+=== l1_s41 step 37  status=ALARM  events=[]
+  ref:   r0 +0.0000 [backward|forward|random|search|vr]  r1 +2.4295 [forward|random|search]
+  *L0    +0.0007 mHa | sigma vs ref: r0 0.9999  r1 0.0595
+  r0 vs prev ref: r0' 0.9825  r1' 0.0140 | vs prev selected L: 0.9362
+  r1 vs prev ref: r0' 0.0852  r1' 0.9825 | vs prev selected L: 0.3868
+
+=== l1_s41 step 38  status=ALARM  events=[]
+  ref:   r0 +0.0000 [backward|forward|random|search|vr]
+  *L0    +0.0001 mHa | sigma vs ref: r0 1.0000
+  r0 vs prev ref: r0' 0.9859  r1' 0.0002 | vs prev selected L: 0.9859
+
+=== l1_s41 step 39  status=ALARM  events=[]
+  ref:   r0 +0.0000 [backward|forward|random|search|vr]
+  *L0    +0.0004 mHa | sigma vs ref: r0 1.0000
+  r0 vs prev ref: r0' 0.9858 | vs prev selected L: 0.9858

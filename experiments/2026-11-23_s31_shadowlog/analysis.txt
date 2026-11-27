@@ -1,0 +1,77 @@
+
+=== step 0  new status=MULTISTATE selected=L0  old status=MULTISTATE selected=L0  events=[['search', None], ['pending', None], ['spawn', 0], ['spawn', 1], ['spawn', 2]]
+  new L0   +0.0000 mHa | best old L0 sigma 1.0000 dE +0.0000 | best ref r0 sigma 1.0000
+  new L1   +1.4521 mHa | best old L1 sigma 1.0000 dE +0.0000 | best ref r2 sigma 0.9610
+  new L2   +1.6261 mHa | best old L2 sigma 1.0000 dE +0.0000 | best ref r4 sigma 0.9903
+  shadow: {"carried": 0, "same": 0, "separated": 0, "nc": 0, "expired": 0, "registered": 3, "alive": 3, "alive_ids": [0, 1, 2]}
+    {"id": 0, "event": "registered", "source": "search", "sv": 0.989, "de_mha": 0.0237, "E_vs_ref_mha": 0.0237}
+    {"id": 1, "event": "registered", "source": "search", "sv": 0.9943, "de_mha": 0.0137, "E_vs_ref_mha": 1.6404}
+    {"id": 2, "event": "registered", "source": "search", "sv": 0.9978, "de_mha": 0.0047, "E_vs_ref_mha": 1.6314}
+
+=== step 1  new status=MULTISTATE selected=L0  old status=MULTISTATE selected=L0  events=[]
+  new L0   +0.0027 mHa | best old L0 sigma 1.0000 dE -0.0000 | best ref r0 sigma 0.9989
+  new L1   +1.5495 mHa | best old L1 sigma 1.0000 dE +0.0000 | best ref r2 sigma 0.9211
+  new L2   +1.6096 mHa | best old L2 sigma 1.0000 dE -0.0000 | best ref r3 sigma 0.9922
+  shadow: {"carried": 3, "same": 0, "separated": 0, "nc": 0, "expired": 0, "registered": 0, "alive": 3, "alive_ids": [0, 1, 2]}
+    {"id": 0, "cycles": 7, "lineages": [[0, 0.9898, 0.0072], [1, 0.0243, -1.5396], [2, 0.0185, -1.5997]], "event": "followed", "E_vs_ref_mha": 0.0099}
+    {"id": 1, "cycles": 11, "lineages": [[0, 0.0196, 1.6198], [1, 0.0963, 0.073], [2, 0.9927, 0.0129]], "event": "followed", "E_vs_ref_mha": 1.6225}
+    {"id": 2, "cycles": 10, "lineages": [[0, 0.0862, 1.6133], [1, 0.1009, 0.0665], [2, 0.9977, 0.0064]], "event": "followed", "E_vs_ref_mha": 1.616}
+
+=== step 2  new status=MULTISTATE selected=L0  old status=MULTISTATE selected=L0  events=[]
+  new L0   +0.0020 mHa | best old L0 sigma 1.0000 dE +0.0000 | best ref r0 sigma 0.9994
+  new L2   +1.3088 mHa | best old L2 sigma 1.0000 dE -0.0000 | best ref r3 sigma 0.9993
+  new L1   +1.4327 mHa | best old L1 sigma 1.0000 dE +0.0000 | best ref r8 sigma 0.9355
+  shadow: {"carried": 3, "same": 0, "separated": 0, "nc": 0, "expired": 0, "registered": 1, "alive": 4, "alive_ids": [0, 1, 2, 3]}
+    {"id": 0, "cycles": 19, "lineages": [[0, 0.9951, 0.0021], [1, 0.08, -1.4286], [2, 0.018, -1.3047]], "event": "followed", "E_vs_ref_mha": 0.0041}
+    {"id": 1, "cycles": 11, "lineages": [[0, 0.0349, 1.2986], [1, 0.1155, -0.132], [2, 0.9904, -0.0081]], "event": "followed", "E_vs_ref_mha": 1.3007}
+    {"id": 2, "cycles": 11, "lineages": [[0, 0.088, 1.3101], [1, 0.1214, -0.1205], [2, 0.9976, 0.0034]], "event": "followed", "E_vs_ref_mha": 1.3121}
+    {"id": 3, "event": "registered", "source": "cand_known", "sv": 0.9947, "de_mha": -0.0064, "E_vs_ref_mha": 1.4262}
+
+=== step 3  new status=MULTISTATE selected=L0  old status=MULTISTATE selected=L0  events=[]
+  new L0   +0.0008 mHa | best old L0 sigma 1.0000 dE +0.0000 | best ref r0 sigma 0.9996
+  new L2   +0.9584 mHa | best old L2 sigma 1.0000 dE +0.0000 | best ref r4 sigma 0.9979
+  new L1   +1.2290 mHa | best old L1 sigma 1.0000 dE +0.0000 | best ref r7 sigma 0.9470
+  shadow: {"carried": 4, "same": 0, "separated": 0, "nc": 0, "expired": 0, "registered": 0, "alive": 4, "alive_ids": [0, 1, 2, 3]}
+    {"id": 0, "cycles": 20, "lineages": [[0, 0.9981, 0.006], [1, 0.0909, -1.2222], [2, 0.0026, -0.9515]], "event": "followed", "E_vs_ref_mha": 0.0068}
+    {"id": 1, "cycles": 15, "lineages": [[0, 0.0601, 0.9332], [1, 0.1204, -0.295], [2, 0.9918, -0.0243]], "event": "followed", "E_vs_ref_mha": 0.934}
+    {"id": 2, "cycles": 11, "lineages": [[0, 0.0325, 0.9556], [1, 0.1159, -0.2726], [2, 0.9974, -0.002]], "event": "followed", "E_vs_ref_mha": 0.9564}
+    {"id": 3, "cycles": 12, "lineages": [[0, 0.1133, 1.2248], [1, 0.997, -0.0034], [2, 0.0263, 0.2673]], "event": "followed", "E_vs_ref_mha": 1.2256}
+
+=== step 4  new status=MULTISTATE selected=L0  old status=MULTISTATE selected=L0  events=[['lost', 1], ['revive', 1], ['full', None]]
+  new L0   +0.0123 mHa | best old L0 sigma 1.0000 dE +0.0000 | best ref r1 sigma 0.9986
+  new L2   +0.7190 mHa | best old L2 sigma 1.0000 dE -0.0000 | best ref r4 sigma 0.9842
+  new L1   +0.9503 mHa | best old L1 sigma 1.0000 dE +0.0000 | best ref r7 sigma 0.9622
+  shadow: {"carried": 4, "same": 1, "separated": 1, "nc": 0, "expired": 0, "registered": 1, "alive": 3, "alive_ids": [1, 2, 4]}
+    {"id": 0, "cycles": 25, "lineages": [[0, 0.9992, 0.0058], [2, 0.0188, -0.7009]], "event": "same", "E_vs_ref_mha": 0.018}
+    {"id": 1, "cycles": 42, "lineages": [[0, 0.15, 0.7262], [2, 0.9876, 0.0195]], "event": "followed", "E_vs_ref_mha": 0.7385}
+    {"id": 2, "cycles": 27, "lineages": [[0, 0.1484, 0.7262], [2, 0.989, 0.0194]], "event": "followed", "E_vs_ref_mha": 0.7384}
+    {"id": 3, "cycles": 32, "lineages": [[0, 0.2612, 1.0225], [2, 0.0874, 0.3158]], "event": "distinct", "E_vs_ref_mha": 1.0348}
+    {"id": 3, "event": "admission", "verdict": "full"}
+    {"id": 4, "event": "registered", "source": "cand_queue", "sv": 0.9396, "de_mha": 0.1228, "E_vs_ref_mha": 1.0713}
+
+=== step 5  new status=MULTISTATE selected=L0  old status=MULTISTATE selected=L0  events=[['lost', 2], ['revive', 2], ['evict', 1], ['spawn', 3], ['full', None], ['full', None], ['merge', 3], ['escalate', None]]
+  new L0   +0.0296 mHa | best old L0 sigma 1.0000 dE -0.0000 | best ref r1 sigma 0.9998
+  new L2   +0.7038 mHa | best old L2 sigma 1.0000 dE -0.0000 | best ref r7 sigma 0.9545
+  shadow: {"carried": 3, "same": 0, "separated": 3, "nc": 0, "expired": 0, "registered": 1, "alive": 1, "alive_ids": [5]}
+    {"id": 1, "cycles": 16, "lineages": [[0, 0.1833, 0.695], [1, 0.1883, -0.2208]], "event": "distinct", "E_vs_ref_mha": 0.7246}
+    {"id": 2, "cycles": 45, "lineages": [[0, 0.2997, 0.712], [1, 0.2583, -0.2037]], "event": "distinct", "E_vs_ref_mha": 0.7416}
+    {"id": 4, "cycles": 19, "lineages": [[0, 0.2904, 0.999], [1, 0.9303, 0.0832]], "event": "separated", "E_vs_ref_mha": 1.0285}
+    {"id": 1, "event": "admission", "verdict": "spawn:3"}
+    {"id": 2, "event": "admission", "verdict": "full"}
+    {"id": 5, "event": "registered", "source": "cand_known", "sv": 0.9955, "de_mha": -0.0246, "E_vs_ref_mha": 0.9207}
+
+=== step 6  new status=DEGENERATE selected=L0  old status=DEGENERATE selected=L0  events=[['search', None], ['pending', None], ['spawn', 4], ['evict', 2], ['spawn', 5], ['full', None], ['full', None], ['full', None], ['full', None], ['full', None]]
+  new L0   +0.0004 mHa | best old L0 sigma 1.0000 dE +0.0000 | best ref r0 sigma 0.9999
+  new L4   +0.0129 mHa | best old L4 sigma 1.0000 dE +0.0000 | best ref r1 sigma 1.0000
+  new L5   +0.3834 mHa | best old L5 sigma 0.9677 dE +0.0239 | best ref r3 sigma 0.9780
+  shadow: {"carried": 1, "same": 0, "separated": 1, "nc": 0, "expired": 0, "registered": 9, "alive": 9, "alive_ids": [6, 7, 8, 9, 10, 11, 12, 13, 14]}
+    {"id": 5, "cycles": 34, "lineages": [[0, 0.1928, 1.0251], [2, 0.2687, 0.1838]], "event": "distinct", "E_vs_ref_mha": 1.0255}
+    {"id": 6, "event": "registered", "source": "search", "sv": 0.9048, "de_mha": 0.1084, "E_vs_ref_mha": 1.0771}
+    {"id": 7, "event": "registered", "source": "search", "sv": 0.9107, "de_mha": 0.0249, "E_vs_ref_mha": 0.8658}
+    {"id": 8, "event": "registered", "source": "search", "sv": 0.9283, "de_mha": 0.0376, "E_vs_ref_mha": 0.8763}
+    {"id": 9, "event": "registered", "source": "search", "sv": 0.9428, "de_mha": 0.036, "E_vs_ref_mha": 0.8769}
+    {"id": 10, "event": "registered", "source": "search", "sv": 0.9593, "de_mha": 0.0489, "E_vs_ref_mha": 0.0493}
+    {"id": 11, "event": "registered", "source": "search", "sv": 0.9741, "de_mha": 0.0362, "E_vs_ref_mha": 0.0366}
+    {"id": 12, "event": "registered", "source": "search", "sv": 0.9778, "de_mha": 0.0118, "E_vs_ref_mha": 0.736}
+    {"id": 13, "event": "registered", "source": "search", "sv": 0.9891, "de_mha": 0.0273, "E_vs_ref_mha": 0.8659}
+    {"id": 14, "event": "registered", "source": "search", "sv": 0.9982, "de_mha": 0.0042, "E_vs_ref_mha": 0.7242}

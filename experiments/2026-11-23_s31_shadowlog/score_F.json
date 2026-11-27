@@ -1,0 +1,327 @@
+{
+ "summary": {
+  "steps": 7,
+  "scored": 7,
+  "ref_missing": 0,
+  "miss": [],
+  "warn": [
+   5
+  ],
+  "below_ref": [],
+  "de_mha_min": 2.156139089493081e-05,
+  "de_mha_max": 0.02957385549962055,
+  "recall_2mha": {
+   "n_ref": 69,
+   "any": 31,
+   "one_to_one": 19
+  },
+  "recall_1mha": {
+   "n_ref": 35,
+   "any": 20,
+   "one_to_one": 12
+  },
+  "recovery": [],
+  "silent_switch": [],
+  "unresolved": {
+   "steps": 7,
+   "any": 2,
+   "pending_expired": 0,
+   "advance_nc": 2,
+   "refresh_unknown": 2
+  },
+  "shadow_rescues": {
+   "promoted": 1,
+   "selected": 0,
+   "detail": [
+    {
+     "shadow": 1,
+     "step": 5,
+     "lineage": 3,
+     "selected_steps": []
+    }
+   ]
+  }
+ },
+ "cost": {
+  "steps": 7,
+  "tasks": 212,
+  "cycles": 3454,
+  "by_tag": {
+   "admit": {
+    "tasks": 11,
+    "cycles": 31
+   },
+   "advance": {
+    "tasks": 17,
+    "cycles": 243
+   },
+   "l1:base": {
+    "tasks": 15,
+    "cycles": 175
+   },
+   "l1:scratch": {
+    "tasks": 46,
+    "cycles": 562
+   },
+   "l2": {
+    "tasks": 66,
+    "cycles": 1210
+   },
+   "pending": {
+    "tasks": 1,
+    "cycles": 70
+   },
+   "refresh": {
+    "tasks": 30,
+    "cycles": 363
+   },
+   "revive": {
+    "tasks": 2,
+    "cycles": 34
+   },
+   "scratch:atom": {
+    "tasks": 2,
+    "cycles": 161
+   },
+   "scratch:huckel": {
+    "tasks": 2,
+    "cycles": 140
+   },
+   "scratch:minao": {
+    "tasks": 2,
+    "cycles": 98
+   },
+   "shadow": {
+    "tasks": 18,
+    "cycles": 367
+   }
+  },
+  "seconds_total": 2373.0821923301555,
+  "seconds_p50": 227.98600001703016,
+  "seconds_p95": 838.807976584078
+ },
+ "steps": [
+  {
+   "step": 0,
+   "status": "MULTISTATE",
+   "selected": 0,
+   "unresolved": {
+    "pending_expired": 0,
+    "advance_nc": 0,
+    "refresh_unknown": 0,
+    "any": false
+   },
+   "sigma_min": 0.9999952079831278,
+   "de_mha": 2.156139089493081e-05,
+   "reason": "same-state",
+   "passed": true,
+   "warn": false,
+   "lowest_branch_de_mha": 2.156139089493081e-05,
+   "below_ref": false,
+   "n_branches": 3,
+   "n_ref": 7,
+   "recall_2mha": {
+    "n_ref": 7,
+    "any": 4,
+    "one_to_one": 3
+   },
+   "recall_1mha": {
+    "n_ref": 1,
+    "any": 1,
+    "one_to_one": 1
+   }
+  },
+  {
+   "step": 1,
+   "status": "MULTISTATE",
+   "selected": 0,
+   "sv_prev_selected": 0.9969062073541956,
+   "silent_switch": false,
+   "unresolved": {
+    "pending_expired": 0,
+    "advance_nc": 0,
+    "refresh_unknown": 0,
+    "any": false
+   },
+   "sigma_min": 0.9989455203323301,
+   "de_mha": 0.0027317300919094123,
+   "reason": "same-state",
+   "passed": true,
+   "warn": false,
+   "lowest_branch_de_mha": 0.0027317300919094123,
+   "below_ref": false,
+   "n_branches": 3,
+   "n_ref": 7,
+   "recall_2mha": {
+    "n_ref": 7,
+    "any": 4,
+    "one_to_one": 3
+   },
+   "recall_1mha": {
+    "n_ref": 1,
+    "any": 1,
+    "one_to_one": 1
+   }
+  },
+  {
+   "step": 2,
+   "status": "MULTISTATE",
+   "selected": 0,
+   "sv_prev_selected": 0.9975716742095851,
+   "silent_switch": false,
+   "unresolved": {
+    "pending_expired": 0,
+    "advance_nc": 0,
+    "refresh_unknown": 0,
+    "any": false
+   },
+   "sigma_min": 0.9994233384499723,
+   "de_mha": 0.0020458792278077453,
+   "reason": "same-state",
+   "passed": true,
+   "warn": false,
+   "lowest_branch_de_mha": 0.0020458792278077453,
+   "below_ref": false,
+   "n_branches": 3,
+   "n_ref": 10,
+   "recall_2mha": {
+    "n_ref": 10,
+    "any": 5,
+    "one_to_one": 3
+   },
+   "recall_1mha": {
+    "n_ref": 1,
+    "any": 1,
+    "one_to_one": 1
+   }
+  },
+  {
+   "step": 3,
+   "status": "MULTISTATE",
+   "selected": 0,
+   "sv_prev_selected": 0.997630725247889,
+   "silent_switch": false,
+   "unresolved": {
+    "pending_expired": 0,
+    "advance_nc": 0,
+    "refresh_unknown": 0,
+    "any": false
+   },
+   "sigma_min": 0.999602416623923,
+   "de_mha": 0.0007782027751090936,
+   "reason": "same-state",
+   "passed": true,
+   "warn": false,
+   "lowest_branch_de_mha": 0.0007782027751090936,
+   "below_ref": false,
+   "n_branches": 3,
+   "n_ref": 9,
+   "recall_2mha": {
+    "n_ref": 9,
+    "any": 4,
+    "one_to_one": 3
+   },
+   "recall_1mha": {
+    "n_ref": 5,
+    "any": 3,
+    "one_to_one": 2
+   }
+  },
+  {
+   "step": 4,
+   "status": "MULTISTATE",
+   "selected": 0,
+   "sv_prev_selected": 0.9968215961062569,
+   "silent_switch": false,
+   "unresolved": {
+    "pending_expired": 0,
+    "advance_nc": 1,
+    "refresh_unknown": 1,
+    "any": true
+   },
+   "sigma_min": 0.7811735137804513,
+   "de_mha": 0.01227043139806483,
+   "reason": "energy",
+   "passed": true,
+   "warn": false,
+   "lowest_branch_de_mha": 0.01227043139806483,
+   "below_ref": false,
+   "n_branches": 3,
+   "n_ref": 10,
+   "recall_2mha": {
+    "n_ref": 10,
+    "any": 4,
+    "one_to_one": 2
+   },
+   "recall_1mha": {
+    "n_ref": 7,
+    "any": 4,
+    "one_to_one": 2
+   }
+  },
+  {
+   "step": 5,
+   "status": "MULTISTATE",
+   "selected": 0,
+   "sv_prev_selected": 0.992978874929097,
+   "silent_switch": false,
+   "unresolved": {
+    "pending_expired": 0,
+    "advance_nc": 1,
+    "refresh_unknown": 1,
+    "any": true
+   },
+   "sigma_min": 0.6891119653763469,
+   "de_mha": 0.02957385549962055,
+   "reason": "energy",
+   "passed": true,
+   "warn": true,
+   "lowest_branch_de_mha": 0.02957385549962055,
+   "below_ref": false,
+   "n_branches": 2,
+   "n_ref": 14,
+   "recall_2mha": {
+    "n_ref": 14,
+    "any": 4,
+    "one_to_one": 2
+   },
+   "recall_1mha": {
+    "n_ref": 12,
+    "any": 4,
+    "one_to_one": 2
+   }
+  },
+  {
+   "step": 6,
+   "status": "DEGENERATE",
+   "selected": 0,
+   "sv_prev_selected": 0.9946435924818212,
+   "silent_switch": false,
+   "unresolved": {
+    "pending_expired": 0,
+    "advance_nc": 0,
+    "refresh_unknown": 0,
+    "any": false
+   },
+   "sigma_min": 0.9998518525832452,
+   "de_mha": 0.00040438362702843733,
+   "reason": "same-state",
+   "passed": true,
+   "warn": false,
+   "lowest_branch_de_mha": 0.00040438362702843733,
+   "below_ref": false,
+   "n_branches": 3,
+   "n_ref": 12,
+   "recall_2mha": {
+    "n_ref": 12,
+    "any": 6,
+    "one_to_one": 3
+   },
+   "recall_1mha": {
+    "n_ref": 8,
+    "any": 6,
+    "one_to_one": 3
+   }
+  }
+ ]
+}

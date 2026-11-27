@@ -1,0 +1,147 @@
+{
+ "summary": {
+  "steps": 3,
+  "scored": 3,
+  "ref_missing": 0,
+  "miss": [],
+  "warn": [],
+  "below_ref": [],
+  "de_mha_min": 0.00019206163415219635,
+  "de_mha_max": 0.00189336969924625,
+  "recall_2mha": {
+   "n_ref": 6,
+   "any": 5,
+   "one_to_one": 5
+  },
+  "recall_1mha": {
+   "n_ref": 3,
+   "any": 3,
+   "one_to_one": 3
+  }
+ },
+ "cost": {
+  "steps": 3,
+  "tasks": 61,
+  "cycles": 1746,
+  "by_tag": {
+   "admit": {
+    "tasks": 3,
+    "cycles": 5
+   },
+   "advance": {
+    "tasks": 3,
+    "cycles": 63
+   },
+   "l1:scratch": {
+    "tasks": 22,
+    "cycles": 530
+   },
+   "l2": {
+    "tasks": 12,
+    "cycles": 364
+   },
+   "pending": {
+    "tasks": 2,
+    "cycles": 128
+   },
+   "refresh": {
+    "tasks": 12,
+    "cycles": 277
+   },
+   "revive": {
+    "tasks": 2,
+    "cycles": 140
+   },
+   "scratch:atom": {
+    "tasks": 1,
+    "cycles": 91
+   },
+   "scratch:huckel": {
+    "tasks": 1,
+    "cycles": 27
+   },
+   "scratch:minao": {
+    "tasks": 1,
+    "cycles": 100
+   },
+   "shadow": {
+    "tasks": 2,
+    "cycles": 21
+   }
+  },
+  "seconds_total": 563.7852960879973,
+  "seconds_p50": 160.94869167599973,
+  "seconds_p95": 257.550692351396
+ },
+ "steps": [
+  {
+   "step": 0,
+   "status": "MULTISTATE",
+   "sigma_min": 0.9999246194888146,
+   "de_mha": 0.00019206163415219635,
+   "reason": "same-state",
+   "passed": true,
+   "warn": false,
+   "lowest_branch_de_mha": 0.00019206163415219635,
+   "below_ref": false,
+   "n_branches": 2,
+   "n_ref": 3,
+   "recall_2mha": {
+    "n_ref": 2,
+    "any": 2,
+    "one_to_one": 2
+   },
+   "recall_1mha": {
+    "n_ref": 1,
+    "any": 1,
+    "one_to_one": 1
+   }
+  },
+  {
+   "step": 1,
+   "status": "ALARM",
+   "sigma_min": 0.9994626313514945,
+   "de_mha": 0.00189336969924625,
+   "reason": "same-state",
+   "passed": true,
+   "warn": false,
+   "lowest_branch_de_mha": 0.00189336969924625,
+   "below_ref": false,
+   "n_branches": 1,
+   "n_ref": 3,
+   "recall_2mha": {
+    "n_ref": 2,
+    "any": 1,
+    "one_to_one": 1
+   },
+   "recall_1mha": {
+    "n_ref": 1,
+    "any": 1,
+    "one_to_one": 1
+   }
+  },
+  {
+   "step": 2,
+   "status": "MULTISTATE",
+   "sigma_min": 0.9998049567810949,
+   "de_mha": 0.0007680328053538688,
+   "reason": "same-state",
+   "passed": true,
+   "warn": false,
+   "lowest_branch_de_mha": 0.0007680328053538688,
+   "below_ref": false,
+   "n_branches": 2,
+   "n_ref": 2,
+   "recall_2mha": {
+    "n_ref": 2,
+    "any": 2,
+    "one_to_one": 2
+   },
+   "recall_1mha": {
+    "n_ref": 1,
+    "any": 1,
+    "one_to_one": 1
+   }
+  }
+ ]
+}

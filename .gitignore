@@ -33,3 +33,19 @@ docs/superpowers/
 /researchd.plan.toml
 # SLURM 作业输出
 *.o[0-9]*
+
+# 实验原始运行产物不入库(报告 JSON/txt 除外)
+experiments/**/frames/
+experiments/**/run.src/
+experiments/**/*.npz
+experiments/**/*.log
+experiments/**/*.log.jsonl
+experiments/**/*.jsonl
+experiments/**/run.pids
+experiments/**/pids.txt
+experiments/**/l1_s21/
+experiments/**/l1_s31/
+experiments/**/l1_s41/
+!experiments/**/*.state.json
+experiments/**/f.src/
+experiments/**/*.src/

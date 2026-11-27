@@ -1,0 +1,116 @@
+
+=== l1_s31 step 0  status=MULTISTATE  events=[['search', None], ['pending', None], ['spawn', 0], ['spawn', 1], ['spawn', 2]]
+  ref:   r0 +0.0000 [backward|random|search|vr]  r1 +1.4176 [backward|random|vr]  r2 +1.4396 [backward|random|vr]  r3 +1.5796 [backward|random|vr]  r4 +1.6178 [backward|random|vr]  r5 +1.6465 [backward|random|search|vr]  r6 +1.7992 [backward|random]
+  *L0    +0.0000 mHa | sigma vs ref: r0 1.0000  r1 0.0597  r2 0.2197  r3 0.1387  r4 0.0398  r5 0.0253  r6 0.1446
+   L1    +1.4521 mHa | sigma vs ref: r0 0.1239  r1 0.6614  r2 0.9610  r3 0.8954  r4 0.1416  r5 0.1513  r6 0.5812
+   L2    +1.6261 mHa | sigma vs ref: r0 0.0624  r1 0.7229  r2 0.2536  r3 0.3459  r4 0.9903  r5 0.9863  r6 0.7980
+
+=== l1_s31 step 1  status=MULTISTATE  events=[]
+  ref:   r0 +0.0000 [backward|forward|random|search|vr]  r1 +1.4361 [backward|forward|random]  r2 +1.5226 [backward|forward|random|vr]  r3 +1.6046 [backward|forward|random|search]  r4 +1.6273 [backward|forward|random|vr]  r5 +1.6336 [backward|forward|random|search|vr]  r6 +1.8092 [backward|forward|random|vr]
+  *L0    +0.0027 mHa | sigma vs ref: r0 0.9989  r1 0.0203  r2 0.2023  r3 0.0375  r4 0.1101  r5 0.0417  r6 0.1401
+   L1    +1.5495 mHa | sigma vs ref: r0 0.1135  r1 0.6916  r2 0.9211  r3 0.0909  r4 0.9163  r5 0.2046  r6 0.5538
+   L2    +1.6096 mHa | sigma vs ref: r0 0.0600  r1 0.7221  r2 0.3495  r3 0.9922  r4 0.3183  r5 0.9834  r6 0.7951
+  r0 vs prev ref: r0' 0.9969  r1' 0.1001  r2' 0.1796  r3' 0.1856  r4' 0.0338  r5' 0.0057  r6' 0.1621 | vs prev selected L: 0.9969
+  r1 vs prev ref: r0' 0.0217  r1' 0.9969  r2' 0.4419  r3' 0.8941  r4' 0.6274  r5' 0.8285  r6' 0.1661 | vs prev selected L: 0.0186
+  r2 vs prev ref: r0' 0.2025  r1' 0.3470  r2' 0.9952  r3' 0.6849  r4' 0.4728  r5' 0.2043  r6' 0.7972 | vs prev selected L: 0.2035
+  r3 vs prev ref: r0' 0.0360  r1' 0.6343  r2' 0.3751  r3' 0.2316  r4' 0.9969  r5' 0.9590  r6' 0.8635 | vs prev selected L: 0.0380
+  r4 vs prev ref: r0' 0.1110  r1' 0.8879  r2' 0.7658  r3' 0.9969  r4' 0.1963  r5' 0.4751  r6' 0.3111 | vs prev selected L: 0.1083
+  r5 vs prev ref: r0' 0.0402  r1' 0.8325  r2' 0.0917  r3' 0.5045  r4' 0.9517  r5' 0.9969  r6' 0.6802 | vs prev selected L: 0.0428
+  r6 vs prev ref: r0' 0.1392  r1' 0.1493  r2' 0.7471  r3' 0.2999  r4' 0.8639  r5' 0.6798  r6' 0.9969 | vs prev selected L: 0.1397
+
+=== l1_s31 step 2  status=MULTISTATE  events=[]
+  ref:   r0 +0.0000 [backward|forward|random|search|vr]  r1 +1.1745 [forward|random|vr]  r2 +1.3068 [search]  r3 +1.3091 [backward|forward|random|vr]  r4 +1.3221 [forward|random|vr]  r5 +1.3221 [vr]  r6 +1.3232 [backward|random|vr]  r7 +1.3972 [backward|forward|random|search|vr]  r8 +1.4864 [backward|forward|random|vr]  r9 +1.6468 [backward|forward|random]
+  *L0    +0.0020 mHa | sigma vs ref: r0 0.9994  r1 0.0307  r2 0.3059  r3 0.0552  r4 0.0905  r5 0.0819  r6 0.5084  r7 0.1582  r8 0.1119  r9 0.1652
+   L2    +1.3088 mHa | sigma vs ref: r0 0.0494  r1 0.7397  r2 0.8975  r3 0.9993  r4 0.9749  r5 0.9782  r6 0.7727  r7 0.3768  r8 0.2623  r9 0.7734
+   L1    +1.4327 mHa | sigma vs ref: r0 0.1404  r1 0.6979  r2 0.4510  r3 0.0194  r4 0.2728  r5 0.2574  r6 0.5528  r7 0.9040  r8 0.9355  r9 0.5586
+  r0 vs prev ref: r0' 0.9976  r1' 0.0581  r2' 0.1935  r3' 0.0091  r4' 0.1410  r5' 0.0071  r6' 0.1287 | vs prev selected L: 0.9976
+  r1 vs prev ref: r0' 0.0033  r1' 0.9976  r2' 0.3432  r3' 0.6584  r4' 0.8663  r5' 0.8514  r6' 0.1883 | vs prev selected L: 0.0349
+  r2 vs prev ref: r0' 0.2833  r1' 0.8817  r2' 0.0747  r3' 0.8383  r4' 0.5961  r5' 0.9410  r6' 0.5145 | vs prev selected L: 0.3099
+  r3 vs prev ref: r0' 0.0487  r1' 0.6976  r2' 0.3849  r3' 0.9961  r4' 0.2860  r5' 0.9765  r6' 0.8150 | vs prev selected L: 0.0585
+  r4 vs prev ref: r0' 0.0735  r1' 0.8517  r2' 0.1389  r3' 0.9415  r4' 0.5105  r5' 0.9976  r6' 0.6480 | vs prev selected L: 0.0944
+  r5 vs prev ref: r0' 0.0655  r1' 0.8448  r2' 0.1551  r3' 0.9468  r4' 0.4992  r5' 0.9976  r6' 0.6585 | vs prev selected L: 0.0857
+  r6 vs prev ref: r0' 0.4835  r1' 0.8277  r2' 0.2364  r3' 0.6968  r4' 0.5992  r5' 0.8243  r6' 0.3860 | vs prev selected L: 0.5121
+  r7 vs prev ref: r0' 0.1229  r1' 0.3423  r2' 0.9976  r3' 0.4854  r4' 0.7091  r5' 0.2097  r6' 0.8271 | vs prev selected L: 0.1591
+  r8 vs prev ref: r0' 0.1540  r1' 0.8601  r2' 0.7442  r3' 0.1567  r4' 0.9976  r5' 0.4390  r6' 0.3702 | vs prev selected L: 0.1085
+  r9 vs prev ref: r0' 0.1854  r1' 0.1139  r2' 0.8154  r3' 0.8344  r4' 0.3609  r5' 0.6400  r6' 0.9976 | vs prev selected L: 0.1662
+
+=== l1_s31 step 3  status=MULTISTATE  events=[]
+  ref:   r0 +0.0000 [backward|forward|random|vr]  r1 +0.0335 [backward|random|search|vr]  r2 +0.0354 [backward|random|search|vr]  r3 +0.8866 [backward|random|vr]  r4 +0.9583 [backward|forward|random|vr]  r5 +1.0967 [backward|forward|random|vr]  r6 +1.1821 [backward|forward|random|vr]  r7 +1.2899 [backward|forward|random|vr]  r8 +1.4545 [backward|forward|random|vr]
+  *L0    +0.0008 mHa | sigma vs ref: r0 0.9996  r1 0.8961  r2 0.9433  r3 0.4646  r4 0.0716  r5 0.5663  r6 0.1624  r7 0.1207  r8 0.1491
+   L2    +0.9584 mHa | sigma vs ref: r0 0.0405  r1 0.2503  r2 0.1615  r3 0.4437  r4 0.9979  r5 0.7279  r6 0.3536  r7 0.2219  r8 0.7555
+   L1    +1.2290 mHa | sigma vs ref: r0 0.1726  r1 0.2222  r2 0.1385  r3 0.8504  r4 0.0999  r5 0.5239  r6 0.9177  r7 0.9470  r8 0.5833
+  r0 vs prev ref: r0' 0.9965  r1' 0.0390  r2' 0.2888  r3' 0.0087  r4' 0.0606  r5' 0.0510  r6' 0.5016  r7' 0.2308  r8' 0.0650  r9' 0.0923 | vs prev selected L: 0.9970
+  r1 vs prev ref: r0' 0.9056  r1' 0.4263  r2' 0.1321  r3' 0.2698  r4' 0.3083  r5' 0.3128  r6' 0.0710  r7' 0.0142  r8' 0.4881  r9' 0.0914 | vs prev selected L: 0.8909
+  r2 vs prev ref: r0' 0.9511  r1' 0.3110  r2' 0.0142  r3' 0.1842  r4' 0.2043  r5' 0.2099  r6' 0.1925  r7' 0.0285  r8' 0.3984  r9' 0.1176 | vs prev selected L: 0.9402
+  r3 vs prev ref: r0' 0.4332  r1' 0.8466  r2' 0.7922  r3' 0.4104  r4' 0.6141  r5' 0.6005  r6' 0.8876  r7' 0.6272  r8' 0.8124  r9' 0.1034 | vs prev selected L: 0.4603
+  r4 vs prev ref: r0' 0.0958  r1' 0.7679  r2' 0.9239  r3' 0.9945  r4' 0.9836  r5' 0.9858  r6' 0.8129  r7' 0.3249  r8' 0.2999  r9' 0.7476 | vs prev selected L: 0.1242
+  r5 vs prev ref: r0' 0.5618  r1' 0.8134  r2' 0.9389  r3' 0.7001  r4' 0.8115  r5' 0.8029  r6' 0.9950  r7' 0.2194  r8' 0.5330  r9' 0.3475 | vs prev selected L: 0.5895
+  r6 vs prev ref: r0' 0.1023  r1' 0.3603  r2' 0.0624  r3' 0.3810  r4' 0.1337  r5' 0.1493  r6' 0.2059  r7' 0.9976  r8' 0.7751  r9' 0.8351 | vs prev selected L: 0.1107
+  r7 vs prev ref: r0' 0.1669  r1' 0.8186  r2' 0.5234  r3' 0.2021  r4' 0.4330  r5' 0.4213  r6' 0.5340  r7' 0.7552  r8' 0.9976  r9' 0.4408 | vs prev selected L: 0.1415
+  r8 vs prev ref: r0' 0.2042  r1' 0.1199  r2' 0.4725  r3' 0.7665  r4' 0.5921  r5' 0.6023  r6' 0.3629  r7' 0.8360  r8' 0.4367  r9' 0.9976 | vs prev selected L: 0.2121
+
+=== l1_s31 step 4  status=MULTISTATE  events=[['lost', 1], ['revive', 1], ['full', None]]
+  ref:   r0 +0.0000 [backward|forward|random|search|vr]  r1 +0.0093 [backward|forward|random|search|vr]  r2 +0.0581 [backward|forward|random|vr]  r3 +0.6915 [backward|forward|random|vr]  r4 +0.7398 [backward|forward|random|search|vr]  r5 +0.7398 [vr]  r6 +0.9720 [backward|forward|vr]  r7 +1.0076 [backward|forward|random|search|vr]  r8 +1.1532 [backward|forward|random|vr]  r9 +1.3407 [backward|forward|random|vr]
+  *L0    +0.0123 mHa | sigma vs ref: r0 0.7812  r1 0.9986  r2 0.9555  r3 0.5411  r4 0.1817  r5 0.1978  r6 0.6224  r7 0.1782  r8 0.0968  r9 0.1348
+   L2    +0.7190 mHa | sigma vs ref: r0 0.4324  r1 0.0201  r2 0.1555  r3 0.4034  r4 0.9842  r5 0.9813  r6 0.7102  r7 0.3089  r8 0.2071  r9 0.7400
+   L1    +0.9503 mHa | sigma vs ref: r0 0.3954  r1 0.0345  r2 0.2799  r3 0.5829  r4 0.2092  r5 0.2147  r6 0.1171  r7 0.9622  r8 0.9050  r9 0.8196
+  r0 vs prev ref: r0' 0.7887  r1' 0.9794  r2' 0.9490  r3' 0.1191  r4' 0.4145  r5' 0.0283  r6' 0.0591  r7' 0.5708  r8' 0.0250 | vs prev selected L: 0.8036
+  r1 vs prev ref: r0' 0.9947  r1' 0.8467  r2' 0.9024  r3' 0.5562  r4' 0.0698  r5' 0.6094  r6' 0.2809  r7' 0.0017  r8' 0.0603 | vs prev selected L: 0.9918
+  r2 vs prev ref: r0' 0.9611  r1' 0.9778  r2' 0.9947  r3' 0.2377  r4' 0.1209  r5' 0.3465  r6' 0.0639  r7' 0.3250  r8' 0.1184 | vs prev selected L: 0.9679
+  r3 vs prev ref: r0' 0.5153  r1' 0.0623  r2' 0.1774  r3' 0.9976  r4' 0.4619  r5' 0.8799  r6' 0.6562  r7' 0.7817  r8' 0.1351 | vs prev selected L: 0.4911
+  r4 vs prev ref: r0' 0.2095  r1' 0.1093  r2' 0.0111  r3' 0.5472  r4' 0.9916  r5' 0.8268  r6' 0.2782  r7' 0.2398  r8' 0.7367 | vs prev selected L: 0.1989
+  r5 vs prev ref: r0' 0.2257  r1' 0.0925  r2' 0.0060  r3' 0.5504  r4' 0.9893  r5' 0.8322  r6' 0.2778  r7' 0.2335  r8' 0.7391 | vs prev selected L: 0.2153
+  r6 vs prev ref: r0' 0.6257  r1' 0.2197  r2' 0.3377  r3' 0.8790  r4' 0.7534  r5' 0.9976  r6' 0.2042  r7' 0.4554  r8' 0.3641 | vs prev selected L: 0.6091
+  r7 vs prev ref: r0' 0.1221  r1' 0.1501  r2' 0.1026  r3' 0.6437  r4' 0.2569  r5' 0.2288  r6' 0.9966  r7' 0.8304  r8' 0.8270 | vs prev selected L: 0.1001
+  r8 vs prev ref: r0' 0.1388  r1' 0.5410  r2' 0.4589  r3' 0.7591  r4' 0.2464  r5' 0.4579  r6' 0.7824  r7' 0.9976  r8' 0.4854 | vs prev selected L: 0.1664
+  r9 vs prev ref: r0' 0.1896  r1' 0.1985  r2' 0.2242  r3' 0.0928  r4' 0.7144  r5' 0.3655  r6' 0.8266  r7' 0.4840  r8' 0.9976 | vs prev selected L: 0.1997
+
+=== l1_s31 step 5  status=MULTISTATE  events=[['lost', 2], ['revive', 2], ['evict', 1], ['spawn', 3], ['full', None], ['full', None], ['merge', 3], ['escalate', None]]
+  ref:   r0 +0.0000 [backward|forward|random|vr]  r1 +0.0287 [backward|forward|random|search|vr]  r2 +0.0905 [backward|forward|random|search|vr]  r3 +0.4032 [random|search|vr]  r4 +0.4037 [backward]  r5 +0.4039 [backward|random|vr]  r6 +0.6497 [backward|forward|random|vr]  r7 +0.7437 [random|vr]  r8 +0.7438 [forward|random|vr]  r9 +0.7439 [backward|random|vr]  r10 +0.9710 [backward|forward|random|search|vr]  r11 +0.9914 [backward|forward]  r12 +1.1444 [backward|forward|random|vr]  r13 +1.3531 [backward|forward|random|vr]
+  *L0    +0.0296 mHa | sigma vs ref: r0 0.6891  r1 0.9998  r2 0.9233  r3 0.8168  r4 0.8213  r5 0.8224  r6 0.6193  r7 0.3499  r8 0.3843  r9 0.3683  r10 0.2080  r11 0.6741  r12 0.0008  r13 0.0965
+   L2    +0.7038 mHa | sigma vs ref: r0 0.4505  r1 0.0470  r2 0.1353  r3 0.4775  r4 0.4892  r5 0.4949  r6 0.4126  r7 0.9545  r8 0.9413  r9 0.9477  r10 0.2882  r11 0.7350  r12 0.1869  r13 0.7497
+  r0 vs prev ref: r0' 0.9969  r1' 0.7216  r2' 0.9057  r3' 0.1136  r4' 0.3640  r5' 0.3483  r6' 0.0296  r7' 0.1189  r8' 0.5996  r9' 0.0221 | vs prev selected L: 0.7513
+  r1 vs prev ref: r0' 0.7312  r1' 0.9969  r2' 0.9245  r3' 0.6150  r4' 0.1804  r5' 0.1959  r6' 0.6523  r7' 0.2772  r8' 0.0061  r9' 0.0614 | vs prev selected L: 0.9943
+  r2 vs prev ref: r0' 0.9273  r1' 0.9428  r2' 0.9969  r3' 0.2822  r4' 0.0174  r5' 0.0004  r6' 0.3898  r7' 0.0259  r8' 0.3435  r9' 0.1335 | vs prev selected L: 0.9577
+  r3 vs prev ref: r0' 0.6940  r1' 0.7987  r2' 0.7556  r3' 0.4681  r4' 0.3529  r5' 0.3403  r6' 0.2407  r7' 0.6120  r8' 0.1413  r9' 0.4947 | vs prev selected L: 0.7892
+  r4 vs prev ref: r0' 0.7292  r1' 0.8064  r2' 0.7794  r3' 0.4329  r4' 0.3651  r5' 0.3521  r6' 0.2217  r7' 0.5729  r8' 0.0906  r9' 0.4711 | vs prev selected L: 0.7996
+  r5 vs prev ref: r0' 0.7457  r1' 0.8091  r2' 0.7902  r3' 0.4149  r4' 0.3712  r5' 0.3580  r6' 0.2117  r7' 0.5532  r8' 0.0657  r9' 0.4594 | vs prev selected L: 0.8036
+  r6 vs prev ref: r0' 0.0923  r1' 0.5731  r2' 0.2577  r3' 0.9969  r4' 0.5072  r5' 0.5108  r6' 0.8626  r7' 0.6726  r8' 0.7609  r9' 0.1317 | vs prev selected L: 0.5302
+  r7 vs prev ref: r0' 0.1217  r1' 0.3554  r2' 0.1887  r3' 0.5306  r4' 0.9828  r5' 0.9858  r6' 0.8626  r7' 0.2682  r8' 0.1205  r9' 0.7670 | vs prev selected L: 0.3461
+  r8 vs prev ref: r0' 0.0789  r1' 0.3911  r2' 0.2304  r3' 0.5323  r4' 0.9739  r5' 0.9776  r6' 0.8691  r7' 0.2722  r8' 0.0978  r9' 0.7715 | vs prev selected L: 0.3829
+  r9 vs prev ref: r0' 0.0993  r1' 0.3745  r2' 0.2107  r3' 0.5320  r4' 0.9784  r5' 0.9817  r6' 0.8665  r7' 0.2699  r8' 0.1090  r9' 0.7692 | vs prev selected L: 0.3657
+  r10 vs prev ref: r0' 0.2226  r1' 0.1453  r2' 0.0936  r3' 0.6476  r4' 0.2300  r5' 0.2323  r6' 0.1864  r7' 0.9963  r8' 0.8604  r9' 0.8246 | vs prev selected L: 0.1000
+  r11 vs prev ref: r0' 0.0447  r1' 0.6574  r2' 0.4124  r3' 0.8581  r4' 0.8194  r5' 0.8260  r6' 0.9969  r7' 0.1878  r8' 0.3925  r9' 0.4000 | vs prev selected L: 0.6331
+  r12 vs prev ref: r0' 0.6143  r1' 0.0653  r2' 0.3855  r3' 0.7371  r4' 0.2099  r5' 0.2025  r6' 0.4006  r7' 0.8224  r8' 0.9969  r9' 0.5052 | vs prev selected L: 0.1181
+  r13 vs prev ref: r0' 0.1011  r1' 0.1416  r2' 0.2017  r3' 0.1040  r4' 0.7316  r5' 0.7354  r6' 0.3986  r7' 0.8129  r8' 0.5045  r9' 0.9969 | vs prev selected L: 0.1663
+
+=== l1_s31 step 6  status=DEGENERATE  events=[['search', None], ['pending', None], ['spawn', 4], ['evict', 2], ['spawn', 5], ['full', None], ['full', None], ['full', None], ['full', None]]
+  ref:   r0 +0.0000 [backward|forward|random|vr]  r1 +0.0129 [forward|random|search|vr]  r2 +0.0584 [forward|random|vr]  r3 +0.4214 [forward|random|vr]  r4 +0.4216 [forward|random|vr]  r5 +0.4218 [random]  r6 +0.7345 [forward|random|vr]  r7 +0.8757 [backward|forward|random|search|vr]  r8 +1.0248 [backward|forward|random|vr]  r9 +1.0896 [backward|forward|random|vr]  r10 +1.2170 [backward|forward|random|vr]  r11 +1.4290 [backward|forward|random|vr]
+  *L0    +0.0004 mHa | sigma vs ref: r0 0.9999  r1 0.7512  r2 0.9259  r3 0.8114  r4 0.8095  r5 0.8083  r6 0.5306  r7 0.2412  r8 0.1963  r9 0.6286  r10 0.0116  r11 0.0883
+   L4    +0.0129 mHa | sigma vs ref: r0 0.7635  r1 1.0000  r2 0.9422  r3 0.7557  r4 0.7385  r5 0.7258  r6 0.1497  r7 0.2126  r8 0.1981  r9 0.0333  r10 0.5876  r11 0.0790
+   L5    +0.3595 mHa | sigma vs ref: r0 0.6105  r1 0.8081  r2 0.7179  r3 0.9307  r4 0.9239  r5 0.9181  r6 0.0502  r7 0.6198  r8 0.3291  r9 0.2013  r10 0.1956  r11 0.5245
+  r0 vs prev ref: r0' 0.7172  r1' 0.9946  r2' 0.9380  r3' 0.8197  r4' 0.8261  r5' 0.8282  r6' 0.5872  r7' 0.3316  r8' 0.3671  r9' 0.3506  r10' 0.1827  r11' 0.6500  r12' 0.0383  r13' 0.1028 | vs prev selected L: 0.9946
+  r1 vs prev ref: r0' 0.9946  r1' 0.7456  r2' 0.9341  r3' 0.7110  r4' 0.7452  r5' 0.7612  r6' 0.0693  r7' 0.1185  r8' 0.0757  r9' 0.0961  r10' 0.2002  r11' 0.0593  r12' 0.5942  r13' 0.0883 | vs prev selected L: 0.7330
+  r2 vs prev ref: r0' 0.9143  r1' 0.9229  r2' 0.9946  r3' 0.7742  r4' 0.7979  r5' 0.8085  r6' 0.2524  r7' 0.1561  r8' 0.1981  r9' 0.1783  r10' 0.0728  r11' 0.3911  r12' 0.3799  r13' 0.1688 | vs prev selected L: 0.9159
+  r3 vs prev ref: r0' 0.7507  r1' 0.8084  r2' 0.7972  r3' 0.9946  r4' 0.9946  r5' 0.9946  r6' 0.3930  r7' 0.2674  r8' 0.2343  r9' 0.2498  r10' 0.4913  r11' 0.1820  r12' 0.0510  r13' 0.4583 | vs prev selected L: 0.8017
+  r4 vs prev ref: r0' 0.7330  r1' 0.8066  r2' 0.7861  r3' 0.9946  r4' 0.9946  r5' 0.9946  r6' 0.4123  r7' 0.2639  r8' 0.2315  r9' 0.2466  r10' 0.5133  r11' 0.1918  r12' 0.0777  r13' 0.4711 | vs prev selected L: 0.8004
+  r5 vs prev ref: r0' 0.7197  r1' 0.8056  r2' 0.7781  r3' 0.9946  r4' 0.9946  r5' 0.9946  r6' 0.4271  r7' 0.2601  r8' 0.2282  r9' 0.2431  r10' 0.5291  r11' 0.2000  r12' 0.0974  r13' 0.4794 | vs prev selected L: 0.7997
+  r6 vs prev ref: r0' 0.2105  r1' 0.5372  r2' 0.1899  r3' 0.3858  r4' 0.3479  r5' 0.3287  r6' 0.9946  r7' 0.5503  r8' 0.5479  r9' 0.5496  r10' 0.6480  r11' 0.8515  r12' 0.7808  r13' 0.0953 | vs prev selected L: 0.5523
+  r7 vs prev ref: r0' 0.2841  r1' 0.2478  r2' 0.0635  r3' 0.3015  r4' 0.3108  r5' 0.3156  r6' 0.5084  r7' 0.9946  r8' 0.9895  r9' 0.9922  r10' 0.2576  r11' 0.8411  r12' 0.1583  r13' 0.7592 | vs prev selected L: 0.2623
+  r8 vs prev ref: r0' 0.1993  r1' 0.1988  r2' 0.0599  r3' 0.5427  r4' 0.5014  r5' 0.4809  r6' 0.6532  r7' 0.2754  r8' 0.2830  r9' 0.2790  r10' 0.9946  r11' 0.1590  r12' 0.8552  r13' 0.8220 | vs prev selected L: 0.2052
+  r9 vs prev ref: r0' 0.0446  r1' 0.6350  r2' 0.3745  r3' 0.2121  r4' 0.1935  r5' 0.1837  r6' 0.8502  r7' 0.8775  r8' 0.8835  r9' 0.8811  r10' 0.1631  r11' 0.9946  r12' 0.3906  r13' 0.4223 | vs prev selected L: 0.6490
+  r10 vs prev ref: r0' 0.6110  r1' 0.0053  r2' 0.3551  r3' 0.1269  r4' 0.0762  r5' 0.0512  r6' 0.7562  r7' 0.1249  r8' 0.1018  r9' 0.1132  r10' 0.8539  r11' 0.3907  r12' 0.9946  r13' 0.4979 | vs prev selected L: 0.0094
+  r11 vs prev ref: r0' 0.0353  r1' 0.0903  r2' 0.1565  r3' 0.4713  r4' 0.4480  r5' 0.4365  r6' 0.1061  r7' 0.7808  r8' 0.7860  r9' 0.7834  r10' 0.8118  r11' 0.4248  r12' 0.4958  r13' 0.9946 | vs prev selected L: 0.0941
+
+=== l1_s31 step 7  status=DEGENERATE  events=[['full', None], ['full', None], ['full', None], ['full', None], ['full', None], ['full', None], ['full', None], ['full', None], ['full', None], ['full', None], ['full', None]]
+  ref:   r0 +0.0000 [backward|forward|random|vr]  r1 +1.0392 [backward|forward|random|search|vr]  r2 +1.1830 [backward|forward|random|search|vr]  r3 +1.2087 [backward|forward|random|vr]  r4 +1.3395 [forward|random|vr]  r5 +1.4135 [backward|forward|random]  r6 +1.6158 [backward|forward|random|vr]
+  *L0    +0.0006 mHa | sigma vs ref: r0 0.9998  r1 0.0833  r2 0.1523  r3 0.1305  r4 0.5326  r5 0.0781  r6 0.1300
+   L4    +0.0777 mHa | sigma vs ref: r0 0.8439  r1 0.4451  r2 0.1611  r3 0.1967  r4 0.0671  r5 0.5460  r6 0.1232
+   L5    +0.5988 mHa | sigma vs ref: r0 0.6322  r1 0.4845  r2 0.3604  r3 0.6865  r4 0.2585  r5 0.2146  r6 0.5321
+  r0 vs prev ref: r0' 0.9930  r1' 0.7858  r2' 0.9476  r3' 0.7942  r4' 0.7904  r5' 0.7879  r6' 0.4764  r7' 0.2447  r8' 0.1251  r9' 0.6086  r10' 0.0842  r11' 0.1386 | vs prev selected L: 0.9930
+  r1 vs prev ref: r0' 0.1349  r1' 0.5395  r2' 0.2215  r3' 0.1522  r4' 0.1303  r5' 0.1134  r6' 0.8915  r7' 0.7069  r8' 0.4623  r9' 0.7948  r10' 0.8178  r11' 0.0981 | vs prev selected L: 0.1464
+  r2 vs prev ref: r0' 0.2253  r1' 0.1474  r2' 0.0223  r3' 0.5371  r4' 0.5584  r5' 0.5736  r6' 0.6449  r7' 0.2729  r8' 0.9930  r9' 0.1650  r10' 0.8294  r11' 0.8159 | vs prev selected L: 0.2413
+  r3 vs prev ref: r0' 0.1260  r1' 0.3154  r2' 0.0569  r3' 0.4539  r4' 0.4486  r5' 0.4435  r6' 0.4949  r7' 0.9929  r8' 0.2905  r9' 0.7968  r10' 0.1794  r11' 0.7726 | vs prev selected L: 0.1252
+  r4 vs prev ref: r0' 0.5547  r1' 0.0556  r2' 0.2811  r3' 0.0739  r4' 0.0851  r5' 0.0944  r6' 0.8530  r7' 0.8813  r8' 0.1498  r9' 0.9930  r10' 0.4355  r11' 0.4459 | vs prev selected L: 0.5594
+  r5 vs prev ref: r0' 0.0036  r1' 0.5817  r2' 0.3526  r3' 0.0537  r4' 0.0804  r5' 0.1000  r6' 0.8115  r7' 0.2080  r8' 0.8408  r9' 0.4407  r10' 0.9930  r11' 0.4549 | vs prev selected L: 0.0130
+  r6 vs prev ref: r0' 0.0793  r1' 0.0371  r2' 0.1286  r3' 0.4893  r4' 0.5008  r5' 0.5082  r6' 0.0644  r7' 0.7864  r8' 0.8010  r9' 0.4436  r10' 0.4530  r11' 0.9930 | vs prev selected L: 0.0682

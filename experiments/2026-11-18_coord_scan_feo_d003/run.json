@@ -1,0 +1,101 @@
+{
+ "params": {
+  "max_lineages": 3,
+  "keep_window": 0.002,
+  "prune_window": 0.004,
+  "n_prune": 2,
+  "cap": 30,
+  "cap_near": 70,
+  "near_gap": 0.0005,
+  "revive_steps": 3,
+  "search_every": 10,
+  "screen_cycles": 4,
+  "screen_window": 0.005,
+  "max_interval": 4,
+  "grad_reseat_cycles": 10,
+  "densify_steps": 4,
+  "escalate_unknown": 2,
+  "screen_margin": 0.005,
+  "densify_random": 40,
+  "shadow_sv": 0.999,
+  "shadow_steps": 5,
+  "shadow_per_frame": false,
+  "shadow_skip_densify": true
+ },
+ "pairs": [
+  {
+   "pair_id": "Fe-O1",
+   "atoms": [
+    0,
+    1
+   ],
+   "donor_class": "Fe-O"
+  },
+  {
+   "pair_id": "Fe-O4",
+   "atoms": [
+    0,
+    4
+   ],
+   "donor_class": "Fe-O"
+  },
+  {
+   "pair_id": "Fe-O7",
+   "atoms": [
+    0,
+    7
+   ],
+   "donor_class": "Fe-O"
+  },
+  {
+   "pair_id": "Fe-O10",
+   "atoms": [
+    0,
+    10
+   ],
+   "donor_class": "Fe-O"
+  },
+  {
+   "pair_id": "Fe-O13",
+   "atoms": [
+    0,
+    13
+   ],
+   "donor_class": "Fe-O"
+  },
+  {
+   "pair_id": "Fe-O16",
+   "atoms": [
+    0,
+    16
+   ],
+   "donor_class": "Fe-O"
+  }
+ ],
+ "coords": "benchmarks/out/inputs_scan/feo_pull_d003_coords.npy",
+ "system": "fe2_hexaaqua",
+ "source": {
+  "__init__.py": "4867131295172353fe6c2295851defc7",
+  "alarms.py": "02047b43d025e2559cae12dbd0125daf",
+  "backend.py": "c9627ade8fc9c05b7f4c9624206f401c",
+  "beam.py": "34c066bb949738ede44d965940020d24",
+  "beamrules.py": "48895afb7053343da0e4844bd20e9c4c",
+  "bonding.py": "dc27948a8260fce64c275803c8e40195",
+  "coordination.py": "fcdebcedb14be5b773e568887ea80cb6",
+  "engine.py": "01e50234fa8422f4696c2416f9a6fcbf",
+  "executor.py": "73739712fd074351410775caeb0fb631",
+  "extrapolate.py": "4f69c30ef3a12b8e32a89337fe0a82ed",
+  "fingerprint.py": "a788b443de540a69b55dbecaa8fa0c3d",
+  "frame.py": "9dfb95319f916f9e11262a3d97360ad7",
+  "grassmann.py": "dd10f3f77d740d4b903ac368ab9cf450",
+  "imom.py": "2f027e010d9315e135851ab03b44926c",
+  "lineage.py": "1c3b1b8db58f87281ad71fd8ab22d107",
+  "md.py": "d617b65c839380d9ab082ec75dca104f",
+  "overlap.py": "c30ad6d0a67445b1a042ffea2029751e",
+  "schedule.py": "bf9ede362d18d51d8a5f14463b61d4d6",
+  "search.py": "8e75bcaad9b7b6196cdc9e1770a1566a",
+  "testsystems.py": "a67d16cb07b86cf243cf6e3841bb8855",
+  "tolerances.py": "c561f7ac6ec7bd372c5232581a19f009",
+  "bench_beam.py": "0de535ca7be5bd1779c98b2dedf5edba"
+ }
+}
