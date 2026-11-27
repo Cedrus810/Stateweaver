@@ -88,7 +88,7 @@ UKS/B3LYP、def2-SVP、density fitting、`conv_tol` 1e-7；固定原子集合、
 | 成本 | 总 SCF 周期、任务数、按来源分解（推进 / 搜索 / 影子 / 准入 / 梯度）、墙钟 P50 / P95 | C3 |
 | 未解决比例 | pending 过期、NC、unknown 的步占比 | C1 |
 
-实现（2026-11-18）：`benchmarks/eval_fullref.py`（读全态参考 v2 与 `bench_beam --save-frames` 存的 `<prefix>_<k>_beam.npz`）；上表除"恢复延迟、静默换根、影子救回次数、未解决比例"外已实现，见 `state.md` §4.35。
+实现（2026-11-18）：`benchmarks/eval_fullref.py`（读全态参考 v2 与 `bench_beam --save-frames` 存的 `<prefix>_<k>_beam.npz`）；上表除"恢复延迟、静默换根、影子救回次数、未解决比例"外已实现，见 `state.md` §4.35。这四项 2026-11-24 补上（`state.md` §4.39）。后三项要读 `bench_beam` 的 `<out>.rows.jsonl`（`--rows`），所以正式运行用 `bench_beam`，不用 `bench_coordination`。
 
 ## 7. 失败计分
 

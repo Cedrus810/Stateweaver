@@ -70,7 +70,7 @@ def run(args) -> int:
     coords = np.load(args.coords)[: args.steps]
     obs_path = out / "obs.jsonl"
     obs_path.write_text("")
-    executor = ProcessExecutor(spec, args.workers, args.worker_threads) if args.workers else None
+    executor = ProcessExecutor(spec, args.workers, args.worker_threads, pin=not args.no_pin) if args.workers else None
     try:
         beam = BeamEngine(mol, PySCFBackend(spec), metal_atoms=[args.metal], tol=tol, params=params, executor=executor)
         for k, x in enumerate(coords):
@@ -140,6 +140,8 @@ def main(argv=None) -> int:
     r.add_argument("--shadow-skip-densify", action="store_true")
     r.add_argument("--workers", type=int, default=0)
     r.add_argument("--worker-threads", type=int, default=1)
+    r.add_argument("--no-pin", action="store_true",
+                   help="do not pin the workers: on a shared PBS node (no core isolation, state.md §4.28)")
     e = sub.add_parser("events")
     e.add_argument("--obs", required=True)
     e.add_argument("--thresholds", required=True,

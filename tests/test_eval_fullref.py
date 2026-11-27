@@ -4,7 +4,8 @@ import numpy as np
 import pytest
 
 from bench_beam import save_branches
-from eval_fullref import ledger_cost, score_step
+from eval_fullref import (is_silent_switch, ledger_cost, recovery_delays, score_step, shadow_rescues,
+                          unresolved)
 from sroqm.backend import MethodSpec, PySCFBackend
 from sroqm.frame import Frame
 from sroqm.tolerances import Tolerances
@@ -64,3 +65,42 @@ def test_ledger_cost_folds_screen_segments_into_their_tag(tmp_path):
     c = ledger_cost(p)
     assert c["by_tag"]["l1:scratch"] == dict(tasks=2, cycles=24) and c["cycles"] == 36 and c["tasks"] == 4
     assert c["seconds_total"] == 40.0
+
+
+def test_recovery_delay_counts_steps_from_the_first_miss_to_the_next_pass():
+    steps = [dict(step=0, passed=True), dict(step=1, passed=False), dict(step=2, ref="missing"),
+             dict(step=3, passed=False), dict(step=4, passed=True), dict(step=5, passed=False)]
+    assert recovery_delays(steps) == [dict(start=1, recovered_at=4, delay=3),
+                                      dict(start=5, recovered_at=None, delay=None)]
+
+
+def adv(sel_alarms=()):
+    return dict(advance=[dict(id=3, converged=True, alarms=list(sel_alarms)), dict(id=5, converged=True,
+                                                                                    alarms=["overlap_drop"])])
+
+
+def test_a_silent_switch_needs_a_state_change_with_no_switch_event_and_no_alarm_on_the_selected_lineage():
+    quiet = dict(events=[["spawn", 5]], trace=adv())
+    assert is_silent_switch(0.5, quiet, 3, TOL)
+    assert not is_silent_switch(0.95, quiet, 3, TOL)
+    assert not is_silent_switch(0.5, dict(events=[["switch", 3]], trace=adv()), 3, TOL)
+    assert not is_silent_switch(0.5, dict(events=[], trace=adv(["overlap_drop"])), 3, TOL)
+    assert is_silent_switch(0.5, dict(events=[], trace=adv()), 3, TOL)  # another lineage's alarm does not count
+
+
+def test_shadow_rescue_follows_the_admitted_lineage_to_the_steps_it_is_selected():
+    log = lambda *es: dict(shadow=dict(log=list(es)))
+    rows = [dict(step=4, trace=log(dict(id=3, event="admission", verdict="full"))),
+            dict(step=5, trace=log(dict(id=1, event="admission", verdict="spawn:3"),
+                                   dict(id=2, event="admission", verdict="revive:2"))),
+            dict(step=6, trace=dict(shadow=None))]
+    r = shadow_rescues(rows, {4: 0, 5: 0, 6: 3, 7: 3})
+    assert r == [dict(shadow=1, step=5, lineage=3, selected_steps=[6, 7]),
+                 dict(shadow=2, step=5, lineage=2, selected_steps=[])]
+
+
+def test_unresolved_flags_expired_pending_unconverged_advance_and_refresh_unknown():
+    t = dict(pending=dict(expired=0), advance=[dict(id=0, converged=True), dict(id=1, converged=False)],
+             refresh=dict(unknown=1))
+    assert unresolved(dict(trace=t)) == dict(pending_expired=0, advance_nc=1, refresh_unknown=1, any=True)
+    assert not unresolved(dict(trace=dict(pending=None, advance=None, refresh=None)))["any"]
